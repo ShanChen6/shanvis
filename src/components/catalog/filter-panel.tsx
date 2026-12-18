@@ -51,6 +51,7 @@ export function FilterPanel({ facets, filters }: { facets: Facet[]; filters: Cat
                     <Link
                       href={filtersHref(toggleFilter(filters, facet.key, option.value))}
                       scroll={false}
+                      rel="nofollow"
                       aria-current={option.selected ? "true" : undefined}
                       className={cn(base, "transition-colors hover:bg-accent", option.selected && "text-foreground")}
                     >

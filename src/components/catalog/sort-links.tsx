@@ -12,6 +12,7 @@ export function SortLinks({ filters }: { filters: CatalogFilters }) {
           key={sort}
           href={filtersHref(withSort(filters, sort))}
           scroll={false}
+          rel="nofollow"
           aria-current={filters.sort === sort ? "true" : undefined}
           className={cn(
             "rounded-full px-3 py-1 text-xs transition-colors",
